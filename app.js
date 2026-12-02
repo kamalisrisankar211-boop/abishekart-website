@@ -599,11 +599,28 @@ async function () {
 
     };
 
-    const { error } = await db
-        .from("site_settings")
-        .update(values)
-        .eq("id", settings.id);
+    const { data, error } = await db
+    .from("site_settings")
+    .update(values)
+    .eq("id", 1)
+    .select();
 
+if (error) {
+    document.getElementById("settingsMessage").textContent =
+        error.message;
+    return;
+}
+
+if (!data || data.length === 0) {
+    document.getElementById("settingsMessage").textContent =
+        "Settings update failed. Check Supabase permissions.";
+    return;
+}
+
+document.getElementById("settingsMessage").textContent =
+    "Settings saved successfully!";
+
+await loadSettings();
     if (error) {
 
         document.getElementById("settingsMessage").textContent =
