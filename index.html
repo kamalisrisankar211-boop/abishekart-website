@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Abishek | Video Editor</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <a href="#" class="logo">ABISHEK<span>.</span></a>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#work">My Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button id="loginOpen" class="login-btn">
+        Owner Login
+    </button>
+
+</header>
+
+
+<section class="hero" id="home">
+
+    <p class="small-title">VIDEO EDITOR & CREATIVE DESIGNER</p>
+
+    <h1>
+        CREATING<br>
+        <span>VISUAL STORIES.</span>
+    </h1>
+
+    <p class="hero-text">
+        Every Frame Has A Story.
+        I Bring Those Stories To Life.
+    </p>
+
+    <a href="#work" class="main-btn">EXPLORE MY WORK</a>
+
+</section>
+
+
+<section class="work-section" id="work">
+
+    <div class="section-heading">
+
+        <p>MY PORTFOLIO</p>
+
+        <h2>Selected Works<span>.</span></h2>
+
+    </div>
+
+    <div id="videoGrid" class="video-grid">
+
+        <p>Loading videos...</p>
+
+    </div>
+
+</section>
+
+
+<section class="about-section" id="about">
+
+    <p class="small-title">ABOUT ME</p>
+
+    <h2 id="ownerName">Abishek</h2>
+
+    <p id="ownerRole">
+        Professional Video Editor
+    </p>
+
+</section>
+
+
+<section class="drive-section">
+
+    <p class="small-title">EXPLORE MORE</p>
+
+    <h2>More Creative Works?</h2>
+
+    <p>Explore my additional works through Google Drive.</p>
+
+    <a id="driveButton"
+       href="#"
+       target="_blank"
+       class="drive-btn"
+       style="display:none">
+
+       VIEW GOOGLE DRIVE
+
+    </a>
+
+</section>
+
+
+<section class="contact-section" id="contact">
+
+    <p class="small-title">GET IN TOUCH</p>
+
+    <h2>Let's Work Together<span>.</span></h2>
+
+    <p id="contactName">Abishek</p>
+
+    <p id="contactEmail"></p>
+
+    <p id="contactPhone"></p>
+
+    <a id="instagramButton"
+       href="#"
+       target="_blank"
+       class="social-btn">
+
+       INSTAGRAM
+
+    </a>
+
+</section>
+
+
+<footer>
+
+    <p>© 2026 ABISHEK. ALL RIGHTS RESERVED.</p>
+
+</footer>
+
+
+<!-- OWNER LOGIN -->
+
+<div id="loginModal" class="modal">
+
+    <div class="modal-box">
+
+        <button id="loginClose" class="close-btn">×</button>
+
+        <h2>Owner Login</h2>
+
+        <input
+            type="email"
+            id="ownerEmail"
+            placeholder="Email Address">
+
+        <input
+            type="password"
+            id="ownerPassword"
+            placeholder="Password">
+
+        <button id="loginButton" class="main-btn">
+            LOGIN
+        </button>
+
+        <p id="loginMessage"></p>
+
+    </div>
+
+</div>
+
+
+<!-- OWNER DASHBOARD -->
+
+<section id="dashboard" class="dashboard">
+
+    <div class="dashboard-box">
+
+        <div class="dashboard-header">
+
+            <h2>Owner Dashboard</h2>
+
+            <button id="logoutButton">
+                LOGOUT
+            </button>
+
+        </div>
+
+
+        <h3>Manage Videos</h3>
+
+        <div id="adminVideoGrid" class="admin-grid"></div>
+
+
+        <h3>Website Settings</h3>
+
+        <input id="editName" placeholder="Owner Name">
+
+        <input id="editRole" placeholder="Your Role">
+
+        <input id="editInstagram" placeholder="Instagram Username">
+
+        <input id="editInstagramUrl" placeholder="Instagram URL">
+
+        <input id="editContactName" placeholder="Contact Name">
+
+        <input id="editEmail" placeholder="Email">
+
+        <input id="editPhone" placeholder="Phone Number">
+
+        <input id="editDrive" placeholder="Google Drive Folder URL">
+
+        <button id="saveSettings" class="main-btn">
+            SAVE SETTINGS
+        </button>
+
+        <p id="settingsMessage"></p>
+
+    </div>
+
+</section>
+
+
+<script src="app.js"></script>
+
+</body>
+</html>
