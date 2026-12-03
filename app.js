@@ -237,7 +237,7 @@ async function () {
     loginModal.style.display = "none";
 
     dashboard.style.display = "block";
-
+    await loadSettings();
     await ensureFourSlots();
 
     await loadVideos();
